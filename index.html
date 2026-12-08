@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>중국 편의점·마트·디저트 랭킹 — 로손·허마·호리라이·바왕차지 50선</title>
+<meta name="description" content="2025~2026년 중국 상하이·베이징·청두에서 실제로 팔리고 회자되는 편의점 디저트, 허마셴셩·샘스클럽 베이커리, 호리라이·바오스푸·B&amp;C, 바왕차지·허이티·차바이다오 밀크티, 마트 과자, 야시장 길거리 디저트 50개를 중국어 원문·위안/원화 가격·지도 검색 링크와 함께 정리했습니다.">
+<meta property="og:title" content="중국 편의점·마트·디저트 랭킹 50선">
+<meta property="og:description" content="로손 冰皮月亮蛋糕부터 허마 伯爵瑞士卷, 호리라이 半熟芝士, 바왕차지 伯牙绝弦, 야시장 糖葫芦까지 — 중국어 이름 복사·고덕지도 검색·먹킷리스트 체크리스트.">
+<meta name="theme-color" content="#fdf6ec">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>🥟</text></svg>">
+<style>
+  :root{
+    --bg:#fdf6ec;
+    --paper:#ffffff;
+    --ink:#231a17;
+    --ink-2:#4f413b;
+    --ink-3:#86736a;
+    --line:#efe2d3;
+    --line-2:#e3d2bd;
+    --red:#c8102e;
+    --red-2:#e2374f;
+    --red-soft:#fdecee;
+    --gold:#a8741a;
+    --gold-soft:#fbf1dd;
+    --green:#1f7a4d;
+    --green-soft:#e8f5ee;
+    --shadow-sm:0 1px 2px rgba(35,26,23,.05);
+    --shadow:0 1px 2px rgba(35,26,23,.04), 0 14px 30px -20px rgba(35,26,23,.35);
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(1100px 520px at 108% -8%, #ffe3dd 0%, rgba(255,227,221,0) 62%),
+      radial-gradient(900px 460px at -8% 2%, #fff3d8 0%, rgba(255,243,216,0) 58%),
+      var(--bg);
+    color:var(--ink);
+    font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+    line-height:1.55;
+    letter-spacing:-.01em;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  button{font:inherit;color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  .zh{font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif}
+
+  header.hero{padding:32px 0 8px}
+  .brandline{display:flex;align-items:center;gap:9px;font-weight:800;font-size:14.5px;letter-spacing:.02em;color:var(--ink-2)}
+  .brandline .dot{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px var(--red-soft)}
+  h1{font-size:clamp(28px,5.2vw,44px);line-height:1.14;margin:14px 0 10px;letter-spacing:-.035em;word-break:keep-all}
+  h1 .accent{color:var(--red)}
+  .lede{color:var(--ink-2);font-size:clamp(14.5px,2.1vw,16.5px);max-width:720px;margin:0;word-break:keep-all}
+  .lede strong{font-weight:700}
+
+  .statrow{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+  .pill{display:inline-flex;align-items:center;gap:6px;background:var(--paper);border:1px solid var(--line-2);border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:650;color:var(--ink-2);box-shadow:var(--shadow-sm)}
+  .pill b{color:var(--red);font-weight:800}
+  .pill.rate{background:var(--gold-soft);border-color:#efdcb8;color:#7d5512}
+
+  /* ---------- controls ---------- */
+  .controls{position:sticky;top:0;z-index:40;margin-top:22px;padding:10px 0 12px;background:linear-gradient(to bottom, rgba(253,246,236,.96) 60%, rgba(253,246,236,.86));backdrop-filter:blur(10px);border-bottom:1px solid rgba(227,210,189,.55)}
+  .chiprow{display:flex;gap:7px;overflow-x:auto;padding:2px 0 4px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+  .chiprow::-webkit-scrollbar{height:5px}
+  .chiprow::-webkit-scrollbar-thumb{background:#e4d3bd;border-radius:9px}
+  .chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink-2);border-radius:999px;padding:8px 13px;font-size:13px;font-weight:700;cursor:pointer;transition:.16s;white-space:nowrap}
+  .chip:hover{border-color:#d9bf9f;transform:translateY(-1px)}
+  .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+  .chip .num{font-size:11px;font-weight:800;opacity:.55}
+  .chip[aria-pressed="true"] .num{opacity:.8}
+  .chip.quick[aria-pressed="true"]{background:var(--red);border-color:var(--red)}
+  .chip.quick.new[aria-pressed="true"]{background:#0f7a55;border-color:#0f7a55}
+  .chip.quick.cheap[aria-pressed="true"]{background:#8a5a12;border-color:#8a5a12}
+  .chip.quick.fav[aria-pressed="true"]{background:#a11b47;border-color:#a11b47}
+  .chip.quick.ate[aria-pressed="true"]{background:#1d5f8a;border-color:#1d5f8a}
+  .chip .cnt{font-size:11px;font-weight:800;background:rgba(0,0,0,.07);border-radius:6px;padding:0 5px}
+  .chip[aria-pressed="true"] .cnt{background:rgba(255,255,255,.22)}
+
+  .searchrow{display:flex;gap:8px;margin-top:6px}
+  .search{position:relative;flex:1}
+  .search input{width:100%;appearance:none;border:1px solid var(--line-2);background:var(--paper);border-radius:12px;padding:11px 38px 11px 38px;font-size:14px;color:var(--ink);outline:none;transition:.16s}
+  .search input:focus{border-color:#cfa87c;box-shadow:0 0 0 4px rgba(200,16,46,.07)}
+  .search .ic{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-size:14px;opacity:.55}
+  .search .clear{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:var(--ink-3);font-size:15px;cursor:pointer;padding:6px;border-radius:8px;display:none}
+  .search .clear.on{display:block}
+  .drawerbtn{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:12px;padding:0 14px;font-size:13.5px;font-weight:750;cursor:pointer;position:relative}
+  .drawerbtn .badge{background:var(--red);color:#fff;border-radius:999px;font-size:11px;font-weight:800;min-width:19px;height:19px;display:inline-flex;align-items:center;justify-content:center;padding:0 5px}
+
+  /* ---------- sections + cards ---------- */
+  main{padding:8px 0 10px}
+  .sechead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:30px 0 4px}
+  .sechead h2{font-size:clamp(19px,3vw,24px);margin:0;letter-spacing:-.03em;display:flex;align-items:center;gap:9px;word-break:keep-all}
+  .sechead .sub{color:var(--ink-3);font-size:12.5px;margin:3px 0 0 0;font-weight:600}
+  .sechead .meta{color:var(--ink-3);font-size:12px;font-weight:700;white-space:nowrap}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(318px,1fr));gap:14px;margin-top:12px}
+
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:15px 15px 12px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:9px;position:relative;transition:.18s}
+  .card:hover{transform:translateY(-2px);border-color:#e6cfb4}
+  .card.ate{background:linear-gradient(180deg,#f7fbf8 0%,#fff 55%)}
+  .card .top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+  .rank{display:inline-flex;align-items:center;gap:5px;font-weight:850;font-size:12.5px;color:var(--ink-2);background:#f7efe4;border:1px solid #eddfcd;border-radius:9px;padding:3px 8px;white-space:nowrap}
+  .rank.medal{background:var(--gold-soft);border-color:#efd9ae;color:#7d5512;font-size:13px}
+  .badges{display:flex;flex-wrap:wrap;gap:5px;justify-content:flex-end}
+  .bg{font-size:11px;font-weight:800;border-radius:999px;padding:3px 8px;white-space:nowrap;letter-spacing:-.01em}
+  .bg.new{background:#e6f5ee;color:#0d6b49;border:1px solid #c6e7d8}
+  .bg.pick{background:var(--gold-soft);color:#8a5a12;border:1px solid #efd9ae}
+  .bg.hot{background:var(--red-soft);color:#a30d24;border:1px solid #f6cbd2}
+
+  .name{font-size:17.5px;font-weight:800;letter-spacing:-.03em;margin:1px 0 0;line-height:1.32;word-break:keep-all}
+  .brand{font-size:12px;color:var(--ink-3);font-weight:650;margin-top:-2px}
+  .brand .zh{color:var(--ink-2);font-weight:700}
+
+  .zhrow{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:1px}
+  .zhname{font-size:14px;font-weight:700;background:#fff7ea;border:1px dashed #e8cfa9;border-radius:9px;padding:4px 9px;color:#7a5418}
+  .iconbtn{border:1px solid var(--line-2);background:#fff;border-radius:9px;padding:5px 8px;font-size:11.5px;font-weight:700;color:var(--ink-2);cursor:pointer;white-space:nowrap;transition:.15s}
+  .iconbtn:hover{border-color:#cbae86;background:#fffaf2}
+  .iconbtn:active{transform:scale(.97)}
+
+  .stars{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--ink-3);font-weight:650}
+  .stars .bar{position:relative;flex:1;height:6px;background:#f0e7da;border-radius:99px;overflow:hidden;max-width:120px}
+  .stars .bar i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#e8b04a,#c8102e);border-radius:99px}
+  .stars b{color:var(--ink);font-weight:850;font-size:13px}
+
+  .desc{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.5;word-break:keep-all}
+  .pricerow{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;background:#fdf8f0;border:1px solid #f2e6d5;border-radius:11px;padding:7px 10px}
+  .pricerow .cny{font-size:15px;font-weight:850;color:var(--red);letter-spacing:-.02em}
+  .pricerow .krw{font-size:12.5px;font-weight:750;color:var(--ink-2)}
+  .pricerow .note{font-size:11px;color:var(--ink-3);font-weight:600;width:100%;margin-top:-2px}
+
+  .pc{display:grid;gap:4px;font-size:12.3px;line-height:1.45}
+  .pc .row{display:flex;gap:6px;align-items:flex-start}
+  .pc .k{flex:0 0 auto;font-weight:800;font-size:11.5px;border-radius:6px;padding:1px 5px;margin-top:1px}
+  .pc .good .k{background:var(--green-soft);color:var(--green)}
+  .pc .bad .k{background:#fbeeea;color:#a8532f}
+  .pc .v{color:var(--ink-2);word-break:keep-all}
+  .tip{font-size:12px;color:#7d5512;background:var(--gold-soft);border:1px dashed #efd9ae;border-radius:9px;padding:6px 9px;word-break:keep-all}
+
+  .actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:4px;border-top:1px dashed var(--line);align-items:center}
+  .act{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line-2);background:#fff;border-radius:9px;padding:6px 9px;font-size:11.5px;font-weight:750;color:var(--ink-2);cursor:pointer;text-decoration:none;transition:.15s;white-space:nowrap}
+  .act:hover{border-color:#cbae86;background:#fffaf2}
+  .act[aria-pressed="true"].fav{background:#fdeef3;border-color:#f3bfd0;color:#a11b47}
+  .act[aria-pressed="true"].ate{background:#e9f4fb;border-color:#bcdcf0;color:#1d5f8a}
+
+  .empty{background:var(--paper);border:1px dashed var(--line-2);border-radius:18px;padding:34px 20px;text-align:center;color:var(--ink-3);margin-top:16px}
+  .empty b{display:block;color:var(--ink);font-size:16px;margin-bottom:6px}
+
+  /* ---------- drawer ---------- */
+  .scrim{position:fixed;inset:0;background:rgba(35,26,23,.42);opacity:0;pointer-events:none;transition:.22s;z-index:70;backdrop-filter:blur(2px)}
+  .scrim.on{opacity:1;pointer-events:auto}
+  .drawer{position:fixed;top:0;right:0;height:100%;width:min(430px,100%);background:#fffdf9;z-index:80;transform:translateX(102%);transition:transform .26s cubic-bezier(.3,.8,.3,1);display:flex;flex-direction:column;box-shadow:-18px 0 48px -24px rgba(35,26,23,.5);border-left:1px solid var(--line-2)}
+  .drawer.on{transform:none}
+  .dhead{padding:16px 16px 12px;border-bottom:1px solid var(--line);display:flex;align-items:flex-start;justify-content:space-between;gap:10px;background:linear-gradient(180deg,#fff7ea,#fffdf9)}
+  .dhead h3{margin:0;font-size:17px;letter-spacing:-.02em}
+  .dhead .sub{font-size:12px;color:var(--ink-3);margin-top:2px;font-weight:600}
+  .dclose{border:1px solid var(--line-2);background:#fff;border-radius:10px;width:32px;height:32px;cursor:pointer;font-size:15px;color:var(--ink-2)}
+  .dprog{padding:12px 16px 10px;border-bottom:1px solid var(--line);background:#fffdf9;position:sticky;top:0}
+  .pbar{height:9px;border-radius:99px;background:#f0e7da;overflow:hidden}
+  .pbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#e8b04a,#c8102e);transition:width .28s}
+  .pmeta{display:flex;justify-content:space-between;align-items:baseline;margin-top:7px;font-size:12px;color:var(--ink-3);font-weight:650}
+  .pmeta b{color:var(--ink);font-size:13px}
+  .totals{display:flex;gap:8px;margin-top:9px;flex-wrap:wrap}
+  .tot{flex:1;min-width:110px;background:#fdf8f0;border:1px solid #f2e6d5;border-radius:10px;padding:7px 9px}
+  .tot .l{font-size:10.5px;color:var(--ink-3);font-weight:700}
+  .tot .v{font-size:14px;font-weight:850;color:var(--red);letter-spacing:-.02em}
+  .tot .v small{font-size:11px;color:var(--ink-3);font-weight:650}
+  .dlist{flex:1;overflow-y:auto;padding:10px 12px 14px;display:flex;flex-direction:column;gap:7px}
+  .drow{display:flex;align-items:flex-start;gap:9px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 10px}
+  .drow.done{background:#f6fbf8;border-color:#d6ecdf}
+  .drow .cb{flex:0 0 auto;width:22px;height:22px;border:2px solid #d9c5a9;border-radius:7px;background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;margin-top:1px;transition:.15s}
+  .drow .cb span{opacity:0;font-size:12px;color:#fff;font-weight:900}
+  .drow.done .cb{background:#1f7a4d;border-color:#1f7a4d}
+  .drow.done .cb span{opacity:1}
+  .drow .t{flex:1;min-width:0}
+  .drow .t .n{font-size:13px;font-weight:750;line-height:1.35;word-break:keep-all}
+  .drow.done .t .n{text-decoration:line-through;color:var(--ink-3)}
+  .drow .t .z{font-size:11px;color:#8a6a2c;font-weight:650;margin-top:1px}
+  .drow .t .p{font-size:11px;color:var(--ink-3);font-weight:650;margin-top:1px}
+  .drow .rm{flex:0 0 auto;border:0;background:transparent;color:#c0a992;cursor:pointer;font-size:14px;padding:2px 3px;border-radius:6px}
+  .drow .rm:hover{color:var(--red);background:var(--red-soft)}
+  .dfoot{padding:11px 14px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#fffdf9;display:flex;gap:7px;flex-wrap:wrap}
+  .btn{border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:11px;padding:10px 13px;font-size:12.5px;font-weight:750;cursor:pointer;flex:1;min-width:110px}
+  .btn.ghost{background:#fff;color:var(--ink-2);border-color:var(--line-2)}
+  .btn.kakao{background:#fee500;color:#3b1e1e;border-color:#f2d900}
+  .dnote{padding:0 16px 10px;font-size:10.8px;color:var(--ink-3);line-height:1.45;background:#fffdf9}
+
+  .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,18px);background:#231a17;color:#fff;padding:10px 16px;border-radius:11px;font-size:12.5px;font-weight:700;opacity:0;pointer-events:none;transition:.22s;z-index:95;max-width:86vw;text-align:center}
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+
+  footer{margin:38px 0 46px;padding-top:22px;border-top:1px solid var(--line-2);color:var(--ink-3);font-size:11.8px;line-height:1.7}
+  footer b{color:var(--ink-2)}
+  footer .frow{margin-bottom:8px}
+  footer .src{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+  footer .src span{background:#fff;border:1px solid var(--line);border-radius:8px;padding:3px 8px;font-size:11px;color:var(--ink-2);font-weight:650}
+
+  @media (max-width:640px){
+    .wrap{padding:0 14px}
+    .grid{grid-template-columns:1fr;gap:12px}
+    .card{padding:14px 13px 11px}
+    .sechead{margin:26px 0 2px}
+    .drawer{width:100%;top:auto;bottom:0;height:88%;border-radius:20px 20px 0 0;border-left:0;border-top:1px solid var(--line-2);transform:translateY(104%)}
+    .drawer.on{transform:none}
+    .drawerbtn{padding:0 12px;font-size:13px}
+    .statrow{gap:6px}
+    .pill{font-size:11.5px;padding:5px 10px}
+    h1{font-size:26px}
+    .controls{padding-top:8px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="brandline"><span class="dot"></span>로로의 중국 먹킷리스트 · 2026년 12월판</div>
+    <h1>중국 <span class="accent">편의점·마트·디저트</span> 랭킹 50선</h1>
+    <p class="lede">로손 <span class="zh">冰皮月亮蛋糕</span>부터 허마 <span class="zh">伯爵瑞士卷</span>, 호리라이 <span class="zh">半熟芝士</span>, 바왕차지 <span class="zh">伯牙绝弦</span>, 야시장 <span class="zh">糖葫芦</span>까지. 중국어 이름은 그대로 복사해 매장에서 보여주고, 지도앱 검색에 붙여넣으세요. 가격은 <strong>위안 + 원화</strong>로 같이 적었습니다.</p>
+    <div class="statrow">
+      <span class="pill"><b>50</b>개 아이템 · 6개 채널</span>
+      <span class="pill">🆕 신상·화제 <b id="statNew">0</b></span>
+      <span class="pill">🏆 필수템 <b id="statPick">0</b></span>
+      <span class="pill rate" id="ratePill">환율 1¥ = 약 198원</span>
+    </div>
+  </header>
+
+  <div class="controls">
+    <div class="chiprow" id="channelChips" role="group" aria-label="채널 필터"></div>
+    <div class="chiprow" id="quickChips" role="group" aria-label="빠른 필터"></div>
+    <div class="searchrow">
+      <div class="search">
+        <span class="ic">🔍</span>
+        <input id="q" type="search" inputmode="search" placeholder="한국어·중국어로 검색 (예: 두리안, 半熟芝士, 芋泥)" aria-label="통합 검색">
+        <button class="clear" id="qClear" aria-label="검색어 지우기">✕</button>
+      </div>
+      <button class="drawerbtn" id="openDrawer">🧺 먹킷리스트 <span class="badge" id="drawerBadge">0</span></button>
+    </div>
+  </div>
+
+  <main id="list"></main>
+
+  <footer>
+    <div class="frow"><b>가격 기준</b> · 1¥(위안) = 약 198원. 2026-12-08 06:40 UTC 기준 CNY/KRW 197.93원(valutafx), 한국은행 매매기준율 197.17원(12-07). 매장·도시·시즌·배달앱에 따라 다르며, 카드 환전 수수료는 별도.</div>
+    <div class="frow"><b>★ 편집 점수</b> · 5.0 만점. 실제 후기·판매량·재구매 언급을 종합해 이 페이지에서 매긴 점수이며, 공식 평가가 아닙니다. 맛은 사람마다 다릅니다.</div>
+    <div class="frow"><b>가격 미확인</b> · 신상·한정·지역 한정 제품은 공개된 가격을 확인하지 못해 <b>가격 미확인</b>으로 표기했습니다. 지어낸 가격은 없습니다.</div>
+    <div class="frow"><b>참고한 곳</b> (2025~2026년 공개 글)
+      <div class="src">
+        <span>罗森官网 冰皮月亮 10주년</span><span>上海便利店 신상 시식</span><span>企鹅吃喝指南 盒马 40+</span><span>盒马 抹茶季 시식</span><span>山姆·盒马 재구매 리스트</span><span>好利来 매장 시식</span><span>鲍师傅 홍콩·선전 가이드</span><span>B&amp;C 시식</span><span>霸王茶姬 8주년</span><span>喜茶 메뉴·가격</span><span>茶百道 固体杨枝甘露 보도</span><span>蜜雪冰城 메뉴</span><span>중국 야시장 가이드</span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="내 중국 먹킷리스트" aria-hidden="true">
+  <div class="dhead">
+    <div>
+      <h3>🧺 내 중국 먹킷리스트</h3>
+      <div class="sub">여행 가서 하나씩 체크하며 지워 보세요</div>
+    </div>
+    <button class="dclose" id="closeDrawer" aria-label="닫기">✕</button>
+  </div>
+  <div class="dprog">
+    <div class="pbar"><i id="progBar"></i></div>
+    <div class="pmeta"><span id="progText">0 / 0개 완료</span><span id="progPct">0%</span></div>
+    <div class="totals">
+      <div class="tot"><div class="l">남은 예상 합계</div><div class="v" id="totLeft">¥0 <small>약 0원</small></div></div>
+      <div class="tot"><div class="l">전체 예상 합계</div><div class="v" id="totAll">¥0 <small>약 0원</small></div></div>
+    </div>
+  </div>
+  <div class="dlist" id="dlist"></div>
+  <div class="dnote" id="dnote"></div>
+  <div class="dfoot">
+    <button class="btn ghost" id="clearAte">✅ 다 먹었어요</button>
+    <button class="btn ghost" id="clearList">리스트 비우기</button>
+    <button class="btn kakao" id="copyKakao">💬 카톡 공유용 복사</button>
+  </div>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script>
+const ANALYTICS_CONFIG = {
+  // 예: { provider: "ga4", measurementId: "G-XXXXXXX" }
+};
+
+const RATE = 197.93; // CNY -> KRW, 2026-12-08 06:40 UTC
+
+const CHANNELS = [
+  { id:'cv',     emoji:'🏪', name:'중국 편의점', sub:'로손 罗森 · 패밀리마트 全家 · 세븐일레븐 7-Eleven · 便利蜂' },
+  { id:'mart',   emoji:'🛒', name:'허마셴셩 & 샘스클럽', sub:'盒马鲜生 · 山姆会员店(창고형)' },
+  { id:'bakery', emoji:'🥐', name:'베이커리·디저트 체인', sub:'好利来 · 鲍师傅 · B&C 黄油与面包' },
+  { id:'drink',  emoji:'🧋', name:'밀크티·음료 체인', sub:'霸王茶姬 · 喜茶 · 茶百道 · 蜜雪冰城' },
+  { id:'snack',  emoji:'🍬', name:'마트 과자·선물', sub:'乐事 중국 한정 · 大白兔 · 卫龙 · 산사' },
+  { id:'street', emoji:'🏮', name:'야시장·길거리 디저트', sub:'糖葫芦 · 蛋挞 · 冰粉 · 蛋烘糕 · 双皮奶' }
+];
+
+// badge: 'new' = 🆕 2026 신상·화제, 'pick' = 🏆 꼭 먹어봐야 할 필수템
+// hot: true = 🔥 품절·대기주의
+const ITEMS = [
+  /* ---------- 편의점 ---------- */
+  { ch:'cv', ko:'빙피월량(달케이크)', zh:'冰皮月亮蛋糕', brand:'로손', brandZh:'罗森', badge:'pick', hot:true, stars:4.8,
+    desc:'찹쌀 冰皮에 생초콜릿 무스와 케이크를 겹겹이. 차갑게 먹으면 겉은 쫀득, 속은 진한 초콜릿.',
+    price:9.9, priceNote:'생초콜릿 맛 ¥8.9 / 白桃 맛 ¥9.9',
+    pros:'동물성 크림 사용, 10년 넘게 팔린 로손 간판. 냉장 30분 두면 크림이 아이스크림처럼.',
+    cons:'겉 코코아 파우더로 입가가 지저분해짐. 1개만 먹어도 꽤 배부름.',
+    tip:'봉투를 손에 끼고 먹으면 손이 안 묻어요. 계산 후 바로 냉장고 행.' },
+
+  { ch:'cv', ko:'민트초코 빙피월량', zh:'薄巧味冰皮月亮蛋糕', brand:'로손', brandZh:'罗森', badge:'new', stars:4.2,
+    desc:'민트 무스 + 가운데 생초콜릿 한 덩어리. 리뷰 표현대로 "입안에 에어컨".',
+    price:null, priceNote:'2025 신상, 가격 미확인',
+    pros:'민트초코 좋아하면 반가운 청량함. 시즌 한정으로 금방 사라짐.',
+    cons:'민트 싫어하면 치약 먹는 느낌이라는 후기가 많음.',
+    tip:'여름 시즌에만 도는 맛. 보이면 일단 담으세요.' },
+
+  { ch:'cv', ko:'햄버거 아이스크림', zh:'汉堡雪糕', brand:'로손', brandZh:'罗森', badge:'new', stars:4.0,
+    desc:'번 사이에 치즈 모찌와 아이스크림을 넣어 햄버거 모양 그대로 만든 2025 화제작.',
+    price:null, priceNote:'2025 신상, 가격 미확인',
+    pros:'비주얼 장난 아닌 사진용. 전자레인지에 몇 초만 데우면 빵이 폭신해짐.',
+    cons:'칼로리 높음. 데우면 아이스크림이 녹으니 몇 초만.',
+    tip:'데우기는 3~5초. 그 이상은 아이스크림이 흐릅니다.' },
+
+  { ch:'cv', ko:'슬러피(아이스 슬러시)', zh:'思乐冰', brand:'세븐일레븐', brandZh:'7-Eleven', badge:'pick', stars:4.6,
+    desc:'탄산수와 시럽을 얼려 간 얼음 슬러시. 컵을 사서 기계에서 셀프로 층층이 쌓아 마심.',
+    price:5, priceNote:'사이즈별, 프로모션 땐 1위안대',
+    pros:'¥5로 더위 해결. 색을 겹쳐 담는 재미까지.',
+    cons:'슬러시 기계가 있는 점포만 판매. 녹으면 밍밍해짐.',
+    tip:'뚜껑을 먼저 덮고 부으면 더 많이 담깁니다.' },
+
+  { ch:'cv', ko:'7-11 우유 아이스크림', zh:'网红雪糕 · 牛乳', brand:'세븐일레븐', brandZh:'7-Eleven', badge:'new', stars:4.5,
+    desc:'2026년 7-11 리뷰에서 1위. "진한 소布丁" 같은 우유맛으로 크게 달지 않음.',
+    price:null, priceNote:'2026 리뷰, 가격 미확인',
+    pros:'리뷰어 순위 우유 > 말차 > 초콜릿. 우유맛이 가장 무난하게 맛있음.',
+    cons:'초콜릿 맛은 쓴맛이 강해 호불호. 녹는 속도 빠름.',
+    tip:'아이스크림 칸 맨 안쪽이 가장 차갑습니다.' },
+
+  { ch:'cv', ko:'파이커 커피 케이크', zh:'湃客咖啡盒子蛋糕', brand:'패밀리마트', brandZh:'全家', badge:'pick', stars:4.4,
+    desc:'커피 무스와 촉촉한 시폰을 컵에 담은 케이크. 한 숟갈이 거의 라떼.',
+    price:13.8, priceNote:'1컵, 2022년 시식 기준',
+    pros:'커피 향 진하고 양 많음. 티라미수 대용으로 괜찮다는 평.',
+    cons:'식물성 크림이 원료 2번째. 크림 맛에 민감하면 아쉬움.',
+    tip:'뚜껑에 붙은 크림까지 긁어 먹는 게 국룰.' },
+
+  { ch:'cv', ko:'타오치(복숭아 아이스크림)', zh:'桃気', brand:'패밀리마트', brandZh:'全家', badge:'pick', stars:4.0,
+    desc:'복숭아 모양 초콜릿 껍질 + 크림 + 아이스크림 3층. 리뷰에서 "수寿桃"라 부르는 그 컵.',
+    price:9.9, priceNote:'1개 기준',
+    pros:'선물·사진용으로 최고. 복숭아 시즌에 눈에 띔.',
+    cons:'향이 인공적이고 무거워 하나 다 먹으면 물림.',
+    tip:'사진 먼저, 먹을 땐 반으로 갈라 나눠 드세요.' },
+
+  { ch:'cv', ko:'Kiri 바스크 치즈케이크', zh:'Kiri 巴斯克蛋糕', brand:'비안리펑', brandZh:'便利蜂', badge:'pick', stars:4.6,
+    desc:'Kiri 크림치즈와 생크림으로 만든 바스크. 진하고 부드럽게 떨어짐.',
+    price:16.6, priceNote:'1조각',
+    pros:'원료가 진짜. ¥16.6에 이 정도면 가성비 좋다는 평.',
+    cons:'반숙 흐름 질감은 아님. 단단한 편.',
+    tip:'편의점 3대 브랜드가 안 보이는 골목에서 便利蜂를 찾아보세요.' },
+
+  /* ---------- 마트 ---------- */
+  { ch:'mart', ko:'얼그레이 홍차 스위스롤', zh:'伯爵红茶瑞士卷', brand:'허마셴셩', brandZh:'盒马', badge:'pick', hot:true, stars:4.8,
+    desc:'홍차 향이 도는 시폰에 크림을 넉넉히. 8조각 ¥26.9.',
+    price:26.9, priceNote:'560g 8조각',
+    pros:'냉장하면 크림이 아이스크림처럼 됨. "30위안 디저트보다 낫다"는 후기.',
+    cons:'유통기한이 짧고 냉장고 자리를 많이 차지.',
+    tip:'먹기 30분 전 냉동실에 넣으면 크림이 더 단단해져요.' },
+
+  { ch:'mart', ko:'마오산왕 두리안 천층', zh:'猫山王榴莲千层', brand:'허마셴셩', brandZh:'盒马', badge:'pick', stars:4.6,
+    desc:'두리안 과육 50% 이상, 얇은 천층피에 크림. 500g ¥44.9.',
+    price:44.9, priceNote:'500g',
+    pros:'과육이 진짜 들어 있음. 두리안 좋아하면 만족도 높음.',
+    cons:'냉동 보관하면 천층피가 딱딱해짐. 해동 후 드세요.',
+    tip:'냉장 해동 2시간, 그릇째 흔들어 피가 살아났는지 확인.' },
+
+  { ch:'mart', ko:'흑임자 두유 물모찌', zh:'黑芝麻豆乳水麻薯', brand:'허마셴셩', brandZh:'盒马', badge:'pick', stars:4.5,
+    desc:'미니 컵에 두유 크림 + 흑임자 + 늘어나는 찹쌀. 숟가락 하나 동봉.',
+    price:null, priceNote:'가격 미확인',
+    pros:'안 달고 고소함. 작은데 오후 간식으로 든든.',
+    cons:'양이 아주 적음. 두 개 사야 하는 크기.',
+    tip:'뚜껑 열고 10초만 기다리면 찹쌀이 더 늘어납니다.' },
+
+  { ch:'mart', ko:'건살구 밀크스킨 대복', zh:'新疆吊干杏奶皮子大福', brand:'허마셴셩', brandZh:'盒马', badge:'new', stars:4.7,
+    desc:'신장 건살구 + 밀크스킨(奶皮子) + 살구 리큐어 한 방울. 9개입.',
+    price:34.9, priceNote:'585g 9개입',
+    pros:'리뷰어가 "허마 대복 중 1위"로 꼽은 맛. 층이 진짜 디저트 같음.',
+    cons:'계절 한정. 살구 향이 강해 호불호.',
+    tip:'냉장고에서 꺼내 5분 뒤가 가장 부드러워요.' },
+
+  { ch:'mart', ko:'딸기 팥 대복', zh:'草莓红豆沙大福', brand:'허마셴셩', brandZh:'盒马', badge:'new', stars:4.5,
+    desc:'딸기 한 알을 팥소로 감싼 쫀득 대복. 6개입.',
+    price:29.9, priceNote:'6개입',
+    pros:'딸기가 신선하고 많이 달지 않음. 껍질이 찰지지 않고 깔끔.',
+    cons:'딸기 시즌에만 나옴.',
+    tip:'한 입에 넣으면 딸기가 터져요. 반으로 잘라 드세요.' },
+
+  { ch:'mart', ko:'체다 치즈 크림롤', zh:'切达芝士奶油卷', brand:'허마셴셩', brandZh:'盒马', badge:'new', stars:4.6,
+    desc:'겉은 바삭, 안은 진한 체다 크림. 2026년 11월 리뷰에서 "크림롤 대박".',
+    price:null, priceNote:'2026.11 신상, 가격 미확인',
+    pros:'치즈 향이 진하고 식감 대비가 좋음. 커피와 잘 맞음.',
+    cons:'기름진 편. 재고가 들쭉날쭉.',
+    tip:'에어프라이어 160도 2분이면 갓 구운 느낌.' },
+
+  { ch:'mart', ko:'천층 우유 찢빵', zh:'千层奶香手撕包', brand:'허마셴셩', brandZh:'盒马', badge:'new', hot:true, stars:4.4,
+    desc:'결결이 찢어 먹는 우유 향 빵. 2026년 11월 "품절왕"으로 불린 제품.',
+    price:null, priceNote:'2026.11 신상, 가격 미확인',
+    pros:'결이 살아 있고 우유 향이 진함. 아이들도 잘 먹음.',
+    cons:'품절이 잦아 헛걸음 가능. 당일 먹어야 결이 살아 있음.',
+    tip:'허마 앱에서 매장 재고를 먼저 확인하고 가세요.' },
+
+  { ch:'mart', ko:'오리지널 마薯(찹쌀볼)', zh:'原味麻薯', brand:'샘스클럽', brandZh:'山姆', badge:'pick', hot:true, stars:4.9,
+    desc:'겉은 살짝 바삭, 속은 쫀득한 참깨 마薯 24개. 개당 ¥1.2.',
+    price:29.8, priceNote:'24개입',
+    pros:'가성비 끝판. 참깨 향과 씹는 맛이 중독적.',
+    cons:'이틀 지나면 굳음. 1인 가구엔 양이 너무 많음.',
+    tip:'먹을 만큼만 덜어 밀봉 냉동, 먹기 전 10초 전자레인지.' },
+
+  { ch:'mart', ko:'오리지널·얼그레이 스위스롤', zh:'原味·伯爵瑞士卷', brand:'샘스클럽', brandZh:'山姆', badge:'pick', stars:4.8,
+    desc:'1.2kg 16조각 ¥59.8. 조각당 ¥3.7로 대형마트 롤의 기준.',
+    price:59.8, priceNote:'1.2kg 16조각',
+    pros:'양·가격·맛 3박자. 냉장 후 크림이 아이스크림 같음.',
+    cons:'유통기한 3일 내외. 냉장고 칸을 거의 다 씀.',
+    tip:'한 조각씩 랩으로 싸 냉동하면 2주도 갑니다.' },
+
+  { ch:'mart', ko:'MM 요거트 치즈케이크', zh:'MM酸奶芝士蛋糕', brand:'샘스클럽', brandZh:'山姆', badge:'pick', stars:4.7,
+    desc:'그릭요거트 19% + 크림치즈 33%. 스타벅스 뉴욕치즈케이크와 90% 비슷하다는 평.',
+    price:99.9, priceNote:'1.25kg, 조각 8.3위안꼴',
+    pros:'냉동 → 20분 해동하면 치즈 아이스크림 질감. 조각포장이라 편함.',
+    cons:'덩치 큼. 해동법에 따라 맛이 크게 갈림.',
+    tip:'먹을 양만 꺼내 10초 전자레인지, 나머지는 바로 냉동.' },
+
+  /* ---------- 베이커리 ---------- */
+  { ch:'bakery', ko:'반숙치즈', zh:'半熟芝士', brand:'호리라이', brandZh:'好利来', badge:'pick', hot:true, stars:4.9,
+    desc:'Kiri 치즈를 쓴 푸딩과 치즈케이크 사이 질감. 입에서 사르르 녹음.',
+    price:42, priceNote:'5개입, 배달앱에선 33.8위안대도',
+    pros:'호리라이의 대표 간판. 원미·말차·쌍베리·오레오 등 맛이 계속 늘어남.',
+    cons:'유통기한 5일. 첨가물이 많다는 후기도 있으니 많이 사지 말 것.',
+    tip:'차갑게 먹는 게 기본. 실온 10분 두면 향이 더 올라옴.' },
+
+  { ch:'bakery', ko:'오레오 반숙치즈', zh:'奥利奥半熟芝士', brand:'호리라이', brandZh:'好利来', badge:'pick', stars:4.6,
+    desc:'반숙치즈 위에 오레오 부스러기를 올린 업그레이드판. 4개입.',
+    price:42, priceNote:'4개입(원미는 5개입)',
+    pros:'코코아 향과 바삭한 표면. 아이들이 특히 좋아함.',
+    cons:'원미보다 달고 4개입이라 개당 가격이 높음.',
+    tip:'뚜껑에 붙은 부스러기까지 털어 넣으세요.' },
+
+  { ch:'bakery', ko:'빙산용암', zh:'冰山熔岩', brand:'호리라이', brandZh:'好利来', badge:'pick', stars:4.7,
+    desc:'냉장하면 생초콜릿 무스(빙산), 전자레인지에 돌리면 흐르는 초콜릿(용암).',
+    price:59, priceNote:'200g 2개입',
+    pros:'한 제품으로 두 가지 식감. 초콜릿 좋아하면 만족.',
+    cons:'유통기한 5일, 1개 380~450kcal.',
+    tip:'전자레인지는 10초 단위로. 한 번에 돌리면 그릇째 뜨거워요.' },
+
+  { ch:'bakery', ko:'김 육송 샤오베이', zh:'海苔肉松小贝', brand:'바오스푸', brandZh:'鲍师傅', badge:'pick', hot:true, stars:4.8,
+    desc:'김가루·육송을 마요 크림에 붙인 케이크. 짭짤달콤 조합.',
+    price:32, priceNote:'500g, 무게로 판매(개당 4~8위안)',
+    pros:'갓 사면 육송이 바삭. 짭짤+달콤이 계속 손이 감.',
+    cons:'당일 먹어야 함. 다음 날은 눅눅하고 기름짐.',
+    tip:'줄이 길면 10분쯤. 받자마자 봉투를 열어 김을 빼세요.' },
+
+  { ch:'bakery', ko:'흐르는 치즈 타르트', zh:'流心芝士挞', brand:'바오스푸', brandZh:'鲍师傅', badge:'pick', stars:4.5,
+    desc:'버터 타르트지에 치즈가 흐르는 에그타르트. 개당 ¥8.',
+    price:8, priceNote:'1개',
+    pros:'갓 구운 버터 향. 뜨거울 때 한 입이 최고.',
+    cons:'식으면 맛이 절반. 포장해 가면 아쉬움.',
+    tip:'매장 앞에서 바로 먹는 게 정답. 냅킨 꼭 챙기세요.' },
+
+  { ch:'bakery', ko:'토란 쉐푸', zh:'芋泥雪芙', brand:'바오스푸', brandZh:'鲍师傅', badge:'new', stars:4.4,
+    desc:'수플레처럼 가볍게 부풀린 반죽에 토란 크림을 가득. 2개 ¥9.9.',
+    price:9.9, priceNote:'2개입',
+    pros:'토란 좋아하면 필수. 가볍고 달지 않음.',
+    cons:'금방 주저앉음. 들고 다니면 모양이 망가짐.',
+    tip:'받은 즉시 먹거나, 똑바로 들고 이동.' },
+
+  { ch:'bakery', ko:'버터 크루아상', zh:'黄油牛角包之神', brand:'B&C', brandZh:'黄油与面包', badge:'pick', stars:4.5,
+    desc:'겉은 바삭, 결마다 버터가 살아 있는 크루아상. ¥12.',
+    price:12, priceNote:'1개',
+    pros:'결과 버터 향. 이 가격대에서 퀄리티 좋다는 평.',
+    cons:'웨이팅 기본 30분~1시간. 주말엔 더 김.',
+    tip:'12시 오픈 직전 도착이 가장 짧게 줄 서는 법.' },
+
+  { ch:'bakery', ko:'웰링턴 스테이크 크루아상', zh:'惠灵顿牛排牛角包', brand:'B&C', brandZh:'黄油与面包', badge:'pick', hot:true, stars:4.4,
+    desc:'크루아상 안에 필레 스테이크와 버섯 소스를 넣은 한 끼형 빵. 17~18시 한정.',
+    price:58, priceNote:'1개, 하루 두 번만 굽는 시간 한정',
+    pros:'한 끼로도 충분한 부피. ¥58이면 가성비라는 평.',
+    cons:'시간 맞춰야 함. 식으면 페이스트리가 눅눅.',
+    tip:'시간대는 매장마다 달라요. 가기 전에 매장에 물어보세요.' },
+
+  { ch:'bakery', ko:'생우유 소금 롤', zh:'生乳海盐女王卷', brand:'B&C', brandZh:'黄油与面包', badge:'pick', stars:4.6,
+    desc:'생우유 크림에 소금기를 살짝. 아이스크림 같은 롤케이크.',
+    price:12, priceNote:'1개',
+    pros:'안 느끼하고 깔끔. 커피 없이도 잘 넘어감.',
+    cons:'심플해서 "특별할 것 없다"는 평도.',
+    tip:'크림이 많은 쪽부터 먹으면 마지막이 덜 느끼해요.' },
+
+  /* ---------- 밀크티 ---------- */
+  { ch:'drink', ko:'보아절현(재스민 밀크티)', zh:'伯牙绝弦', brand:'바왕차지', brandZh:'霸王茶姬', badge:'pick', hot:true, stars:4.8,
+    desc:'재스민 설아차에 생우유. 누적 12.5억 잔, 브랜드 매출의 절반을 만드는 대표작.',
+    price:16, priceNote:'중컵 16 / 대컵 20',
+    pros:'0植脂末, 차 향이 깔끔. 미당(3분당)이 가장 균형 좋음.',
+    cons:'"밍밍하다"는 평도. 카페인 있어 밤엔 조심.',
+    tip:'주문은 "少冰 + 微糖". 한국어로는 얼음 적게, 당도 30%.' },
+
+  { ch:'drink', ko:'보아절현 꽃향 버전', zh:'伯牙绝弦 花香版', brand:'바왕차지', brandZh:'霸王茶姬', badge:'new', stars:4.7,
+    desc:'8주년에 나온 업그레이드. 재스민을 6번 훈제해 꽃향을 두 배로.',
+    price:16, priceNote:'사이즈별 16~24위안',
+    pros:'꽃향이 확실히 진함. 따뜻하게 마시면 향이 더 살아남.',
+    cons:'향이 강해 단맛을 줄여야 함. 미당 이하 추천.',
+    tip:'핫 + 미당 조합이 직원 추천.' },
+
+  { ch:'drink', ko:'다육포도(거봉 생과일차)', zh:'多肉葡萄', brand:'허이티', brandZh:'喜茶', badge:'pick', stars:4.8,
+    desc:'껍질 벗긴 거봉 알맹이에 재스민 녹차. 2018년 이후 스테디셀러.',
+    price:18, priceNote:'표준컵 18, 대컵 29',
+    pros:'과육이 진짜 들어 있어 씹는 맛. 상큼하고 깔끔.',
+    cons:'포도 시즌·지점별 재고 차이. 대컵은 가격 점프.',
+    tip:'얼음 적게 + 당도 30%가 과육 맛을 가장 살립니다.' },
+
+  { ch:'drink', ko:'구운 흑당 보보 밀크', zh:'烤黑糖波波牛乳', brand:'허이티', brandZh:'喜茶', badge:'pick', stars:4.7,
+    desc:'65분 졸인 흑당 펄에 생우유. 2012년에 시작된 흑당 펄의 원조격.',
+    price:19, priceNote:'1잔',
+    pros:'펄이 쫀득하고 흑당 향 진함. 겨울엔 핫이 특히 좋음.',
+    cons:'핫 410kcal. 꽤 달아서 당도 조절 필수.',
+    tip:'"少甜 + 少冰", 펄은 빨리 먹어야 딱딱해지지 않아요.' },
+
+  { ch:'drink', ko:'토란 찹쌀 밀크티', zh:'芋泥糯糯', brand:'허이티', brandZh:'喜茶', badge:'new', stars:4.6,
+    desc:'2026년 11월 5일 재출시된 토란+찹쌀 조합. 우유 거품 아래 토란 알갱이.',
+    price:null, priceNote:'2026 재출시, 가격 미확인',
+    pros:'토란 덕후용. 한 잔이 간식+식사.',
+    cons:'포만감 커서 식사 전엔 비추천. 당도 높음.',
+    tip:'숟가락 요청하면 토란을 끝까지 떠먹을 수 있어요.' },
+
+  { ch:'drink', ko:'고체 양지감로', zh:'固体杨枝甘露', brand:'차바이다오', brandZh:'茶百道', badge:'new', hot:true, stars:4.9,
+    desc:'숟가락으로 떠먹는 양지감로. 출시 18일 만에 720만 잔, 2026년 가을 최고 히트.',
+    price:null, priceNote:'2026 가을 한정, 가격 미확인',
+    pros:'망고+자몽+사고+코코넛. 한 컵이 디저트.',
+    cons:'한정·품절 잦음. 칼로리 높음.',
+    tip:'"少冰"으로 주문하면 떠먹기 좋은 농도가 됩니다.' },
+
+  { ch:'drink', ko:'빙선 레몬워터', zh:'冰鲜柠檬水', brand:'미쉐빙청', brandZh:'蜜雪冰城', badge:'pick', stars:4.6,
+    desc:'손으로 두드린 레몬과 얼음, 시럽. ¥4의 기준점.',
+    price:4, priceNote:'1잔(600ml급)',
+    pros:'가격 파괴. 기름진 음식 뒤 해갈용으로 최고.',
+    cons:'얼음이 많으면 밍밍. 시럽 단맛이 인공적.',
+    tip:'"半糖 少冰"이 가장 무난. 加椰果로 씹는 맛 추가.' },
+
+  { ch:'drink', ko:'설왕 대선데(오레오)', zh:'雪王大圣代', brand:'미쉐빙청', brandZh:'蜜雪冰城', badge:'pick', stars:4.4,
+    desc:'부드러운 아이스크림에 오레오를 부숴 올린 선디. ¥6~7.',
+    price:6, priceNote:'6~7위안, 맛별 상이',
+    pros:'맥도날드 선디의 절반 가격. 양 많음.',
+    cons:'금방 녹음. 야외에선 5분 승부.',
+    tip:'테이크아웃 봉투 대신 바로 드세요. 녹으면 다 흘러요.' },
+
+  /* ---------- 마트 과자 ---------- */
+  { ch:'snack', ko:'오이맛 감자칩', zh:'黄瓜味 薯片', brand:'레이즈', brandZh:'乐事', badge:'pick', stars:4.7,
+    desc:'오이 향에 살짝 단맛. 중국에서만 나오는 대표 한정 맛.',
+    price:null, priceNote:'소포장 기준, 가격 미확인',
+    pros:'청량해서 계속 손이 감. 여름에 특히.',
+    cons:'오이 향 호불호. 얇아서 금방 바닥.',
+    tip:'마트 소포장(小包装)이 편의점보다 쌉니다.' },
+
+  { ch:'snack', ko:'마라 가재맛 감자칩', zh:'香辣小龙虾味 薯片', brand:'레이즈', brandZh:'乐事', badge:'pick', stars:4.5,
+    desc:'마라와 마늘 향이 진한 소龙虾 맛. 중국 한정 라인.',
+    price:null, priceNote:'가격 미확인',
+    pros:'향이 강하고 짭짤. 맥주 안주로 좋음.',
+    cons:'짠맛이 세서 한 봉지 다 먹기 힘듦.',
+    tip:'봉지 입구를 접어 두면 향이 덜 새요.' },
+
+  { ch:'snack', ko:'대백토 우유사탕', zh:'大白兔奶糖', brand:'대백토', brandZh:'大白兔', badge:'pick', stars:4.8,
+    desc:'1959년부터 이어진 우유 캔디. 얇은 쌀종이째 먹는 그 맛.',
+    price:26.8, priceNote:'227g 원미 26.8 / 팥맛 15.8',
+    pros:'선물용 국민 간식. 실패 확률 낮음.',
+    cons:'아주 달고 이에 붙음. 여름엔 눅눅해짐.',
+    tip:'작은 선물통이 포장째 선물하기 좋아요.' },
+
+  { ch:'snack', ko:'위룽 마芋쌍(곤약)', zh:'魔芋爽', brand:'웨이룽', brandZh:'卫龙', badge:'pick', stars:4.6,
+    desc:'쫀득한 곤약 줄에 마라 양념. 봉지 3~6위안.',
+    price:5, priceNote:'봉 3~6위안, 박스 30위안',
+    pros:'가성비·중독성 최고. 어디서나 팔아 구하기 쉬움.',
+    cons:'기름지고 매움. 냄새가 남아 가방에 넣으면 안 됨.',
+    tip:'물티슈 필수. 손에 양념이 꽤 남습니다.' },
+
+  { ch:'snack', ko:'산사편', zh:'山楂片', brand:'산사', brandZh:'山楂', badge:'pick', stars:4.3,
+    desc:'산사 열매를 눌러 말린 새콤한 얇은 과자. 3~10위안.',
+    price:7, priceNote:'봉 3~10위안',
+    pros:'기름진 음식 뒤 입가심. 가볍고 짐 안 됨.',
+    cons:'설탕 코팅이 있고, 많이 먹으면 퍽퍽.',
+    tip:'여행 가방 맨 위에. 납작해서 틈새에 쏙.' },
+
+  { ch:'snack', ko:'미둬치 모찌(건빵)', zh:'米多奇馍片', brand:'미둬치', brandZh:'米多奇', badge:'pick', stars:4.2,
+    desc:'건빵 같은 토스트 조각. 짭짤하고 바삭. 봉당 1.5~1.7위안.',
+    price:1.6, priceNote:'봉 1.5~1.7위안(무게 판매)',
+    pros:'¥1대 가성비. 맥주 안주·이동 중 간식.',
+    cons:'퍽퍽하고 맛은 단순. 과자라기보다 비상식량.',
+    tip:'편의점보다 마트 벌크가 훨씬 쌉니다.' },
+
+  { ch:'snack', ko:'간위안 게알맛 해바라기씨', zh:'甘源蟹黄味瓜子仁', brand:'간위안', brandZh:'甘源', badge:'pick', stars:4.4,
+    desc:'게알맛으로 코팅한 껍질 벗긴 해바라기씨. 봉 7.5위안.',
+    price:7.5, priceNote:'봉 기준',
+    pros:'고소+짭짤, 손이 멈추지 않음. 껍질 안 벗겨도 됨.',
+    cons:'짜고 기름짐. 한 봉지가 순식간.',
+    tip:'기차·비행기 간식으로 최고. 냄새도 적어요.' },
+
+  /* ---------- 야시장 ---------- */
+  { ch:'street', ko:'탕후루(산사 설탕조림)', zh:'糖葫芦', brand:'야시장', brandZh:'夜市', badge:'pick', stars:4.7,
+    desc:'산사(또는 딸기·포도)를 꼬치에 꿰어 유리 같은 설탕옷을 입힌 것. 5~15위안.',
+    price:10, priceNote:'꼬치 5~15위안',
+    pros:'바삭한 당피와 새콤한 산사. 겨울 북방의 상징.',
+    cons:'이에 붙고, 녹으면 끈적. 겨울이 제철.',
+    tip:'당피가 투명하고 금이 안 간 것을 고르세요.' },
+
+  { ch:'street', ko:'에그타르트', zh:'蛋挞', brand:'베이커리·KFC', brandZh:'蛋挞', badge:'pick', stars:4.6,
+    desc:'겹겹 파이지에 달걀 커스터드. 광저우·홍콩식 계보. 5~8위안.',
+    price:7, priceNote:'개당 5~8위안',
+    pros:'갓 구운 온도가 전부. 겉은 바삭, 속은 부들.',
+    cons:'식으면 파이지가 눅눅. 포장은 비추.',
+    tip:'"刚出炉的吗?"라고 물어보고 갓 나온 걸 받으세요.' },
+
+  { ch:'street', ko:'빙펀(얼음묵)', zh:'冰粉', brand:'청두 야시장', brandZh:'成都', badge:'pick', stars:4.5,
+    desc:'투명한 얼음묵에 흑당 시럽·땅콩·건포도. 청두에서 매운 음식 뒤 필수. 6~12위안.',
+    price:8, priceNote:'한 그릇 6~12위안',
+    pros:'매운맛 해독 장치. 시원하고 가벼움.',
+    cons:'공업용 젤리를 쓰는 가게는 맛이 밋밋. 손으로 문질러 만든 집을 고르세요.',
+    tip:'"手搓"라고 적힌 집이 진짜 얼음묵입니다.' },
+
+  { ch:'street', ko:'탕유과자(흑당 찹쌀튀김)', zh:'糖油果子', brand:'청두', brandZh:'成都', badge:'pick', stars:4.4,
+    desc:'찹쌀 반죽을 흑당에 졸여 깨를 묻힌 것. 꼬치에 3~4개. 5위안 안팎.',
+    price:5, priceNote:'꼬치 5위안 안팎',
+    pros:'겉바속쫀, 갓 튀기면 최고. 청두 길거리 명물.',
+    cons:'기름 많고 뜨거움. 식으면 딱딱.',
+    tip:'튀긴 지 1분 안에. 봉투에 넣으면 눅눅해져요.' },
+
+  { ch:'street', ko:'단홍가오(계란 팬케이크)', zh:'蛋烘糕', brand:'청두', brandZh:'成都', badge:'pick', stars:4.6,
+    desc:'작은 구리팬에 구운 계란 반죽을 반 접어 딸기잼·육송·건새우 등 원하는 속을 넣음. 3~6위안.',
+    price:5, priceNote:'3~6위안',
+    pros:'¥5 이하가 정설. 달콤·짭짤 골라 먹는 재미.',
+    cons:'관광지에서 5위안 넘으면 바가지. 현지인 줄이 긴 집이 정답.',
+    tip:'딸기잼+육송 반반도 실제로 많이 먹는 조합이에요.' },
+
+  { ch:'street', ko:'솽피나이(이중 우유막)', zh:'双皮奶', brand:'순덕', brandZh:'顺德', badge:'pick', stars:4.5,
+    desc:'우유를 데워 식히며 생기는 막 두 겹이 특징인 광둥 디저트. 8~15위안.',
+    price:12, priceNote:'한 그릇 8~15위안',
+    pros:'따뜻할 때 실키한 질감. 순덕 원조집은 성지순례급.',
+    cons:'차게 주면 맛이 반감. 너무 달면 우유 맛이 죽음.',
+    tip:'"热的"으로 주문하세요. 차가운 버전은 별개 디저트.' },
+
+  { ch:'street', ko:'발자고(찐 찹쌀떡)', zh:'钵仔糕', brand:'광저우', brandZh:'广州', badge:'pick', stars:4.2,
+    desc:'작은 흙그릇에 찐 쫀득한 떡. 팥·계화·초콜릿 등 20가지 맛. 2~5위안.',
+    price:null, priceNote:'가게마다 상이, 가격 미확인',
+    pros:'광저우 골목 간식. 쫀득함과 가벼운 단맛.',
+    cons:'관광지 노점은 부실. 현지인이 사는 집을 고르세요.',
+    tip:'이쑤시개로 둥글게 돌려 빼는 게 정석.' },
+
+  { ch:'street', ko:'싼다파오(三大炮)', zh:'三大炮', brand:'청두', brandZh:'成都', badge:'pick', stars:4.3,
+    desc:'찹쌀 공을 튀겨 깨·콩가루에 굴린 디저트. 던질 때 "둥둥둥" 소리가 이름의 유래. 10위안.',
+    price:10, priceNote:'1인분 10위안 안팎',
+    pros:'만드는 퍼포먼스까지가 상품. 구경+간식.',
+    cons:'관광용 가격·관광용 맛이라는 평도.',
+    tip:'청두 宽窄巷子에서 소리부터 들어보세요.' }
+];
+
+/* ---------- state ---------- */
+const LS_FAV = 'cnSnackRank:fav:v1';
+const LS_ATE = 'cnSnackRank:ate:v1';
+const state = {
+  channel: 'all',
+  quick: { new:false, pick:false, cheap:false, fav:false, ate:false },
+  q: '',
+  fav: new Set(load(LS_FAV)),
+  ate: new Set(load(LS_ATE))
+};
+function load(k){ try { const v = JSON.parse(localStorage.getItem(k) || '[]'); return Array.isArray(v) ? v : []; } catch(e){ return []; } }
+function save(){ try { localStorage.setItem(LS_FAV, JSON.stringify([...state.fav])); localStorage.setItem(LS_ATE, JSON.stringify([...state.ate])); } catch(e){} }
+
+function krw(cny){ return Math.round(cny * RATE / 10) * 10; }
+function won(n){ return n.toLocaleString('ko-KR'); }
+function priceText(it){
+  if (it.price == null) return { cny:'가격 미확인', krw:'' };
+  return { cny:'¥' + (Number.isInteger(it.price) ? it.price : it.price.toFixed(1)), krw:'약 ' + won(krw(it.price)) + '원' };
+}
+function esc(s){ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+/* ---------- counts for chips ---------- */
+document.getElementById('statNew').textContent = ITEMS.filter(i=>i.badge==='new').length;
+document.getElementById('statPick').textContent = ITEMS.filter(i=>i.badge==='pick').length;
+document.getElementById('ratePill').textContent = '환율 1¥ = 약 ' + Math.round(RATE) + '원';
+
+function buildChips(){
+  const cc = document.getElementById('channelChips');
+  const counts = {};
+  ITEMS.forEach(i => counts[i.ch] = (counts[i.ch]||0)+1);
+  let html = '<button class="chip" data-ch="all" aria-pressed="true">전체 <span class="num">' + ITEMS.length + '</span></button>';
+  CHANNELS.forEach(c => {
+    html += '<button class="chip" data-ch="' + c.id + '" aria-pressed="false">' + c.emoji + ' ' + esc(c.name) + ' <span class="num">' + (counts[c.id]||0) + '</span></button>';
+  });
+  cc.innerHTML = html;
+  cc.querySelectorAll('.chip').forEach(b => b.addEventListener('click', () => {
+    state.channel = b.dataset.ch;
+    cc.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    render();
+  }));
+
+  const qc = document.getElementById('quickChips');
+  const qs = [
+    ['new','🆕 신상만','new'], ['pick','🏆 필수템만',''],
+    ['cheap','💸 20위안 이하','cheap'], ['fav','♡ 찜만','fav'], ['ate','✅ 먹어봄만','ate']
+  ];
+  qc.innerHTML = qs.map(([k,label,cls]) =>
+    '<button class="chip quick ' + cls + '" data-q="' + k + '" aria-pressed="false">' + label + ' <span class="cnt">' + quickCount(k) + '</span></button>'
+  ).join('');
+  qc.querySelectorAll('.chip').forEach(b => b.addEventListener('click', () => {
+    const k = b.dataset.q;
+    state.quick[k] = !state.quick[k];
+    b.setAttribute('aria-pressed', String(state.quick[k]));
+    b.querySelector('.cnt').textContent = quickCount(k);
+    render();
+  }));
+}
+function quickCount(k){
+  if (k==='new') return ITEMS.filter(i=>i.badge==='new').length;
+  if (k==='pick') return ITEMS.filter(i=>i.badge==='pick').length;
+  if (k==='cheap') return ITEMS.filter(i=>i.price!=null && i.price<=20).length;
+  if (k==='fav') return state.fav.size;
+  if (k==='ate') return state.ate.size;
+  return 0;
+}
+function refreshQuickCounts(){
+  document.querySelectorAll('#quickChips .chip').forEach(b => {
+    b.querySelector('.cnt').textContent = quickCount(b.dataset.q);
+    b.setAttribute('aria-pressed', String(state.quick[b.dataset.q]));
+  });
+}
+
+/* ---------- filtering ---------- */
+function matches(it){
+  if (state.channel !== 'all' && it.ch !== state.channel) return false;
+  if (state.quick.new && it.badge !== 'new') return false;
+  if (state.quick.pick && it.badge !== 'pick') return false;
+  if (state.quick.cheap && !(it.price != null && it.price <= 20)) return false;
+  if (state.quick.fav && !state.fav.has(it.zh)) return false;
+  if (state.quick.ate && !state.ate.has(it.zh)) return false;
+  const q = state.q.trim().toLowerCase();
+  if (q){
+    const hay = [it.ko, it.zh, it.brand, it.brandZh, it.desc, it.pros, it.cons].join(' ').toLowerCase();
+    if (!hay.includes(q)) return false;
+  }
+  return true;
+}
+
+/* ---------- render ---------- */
+const listEl = document.getElementById('list');
+function render(){
+  const shown = ITEMS.filter(matches);
+  const total = ITEMS.length;
+  let html = '';
+  let any = false;
+  const groups = state.channel === 'all' ? CHANNELS : CHANNELS.filter(c => c.id === state.channel);
+  groups.forEach(c => {
+    const items = shown.filter(i => i.ch === c.id).sort((a,b) => rankOf(a) - rankOf(b));
+    if (!items.length) return;
+    any = true;
+    html += '<section aria-label="' + esc(c.name) + '">';
+    html += '<div class="sechead"><div><h2>' + c.emoji + ' ' + esc(c.name) + '</h2><p class="sub">' + esc(c.sub) + '</p></div><div class="meta">' + items.length + '개</div></div>';
+    html += '<div class="grid">';
+    items.forEach(it => { html += cardHTML(it, rankOf(it)); });
+    html += '</div></section>';
+  });
+  if (!any){
+    html = '<div class="empty"><b>조건에 맞는 디저트가 없어요</b>필터를 하나 풀거나 검색어를 바꿔 보세요.<br>예: <b>ß</b> → 半熟芝士 / 탕후루 / 芋泥</div>';
+  }
+  listEl.innerHTML = html;
+  bindCards();
+  refreshQuickCounts();
+}
+function rankOf(it){
+  const same = ITEMS.filter(x => x.ch === it.ch);
+  return same.indexOf(it) + 1;
+}
+function medal(n){ return n===1?'🥇':n===2?'🥈':n===3?'🥉':''; }
+
+function cardHTML(it, rank){
+  const p = priceText(it);
+  const m = medal(rank);
+  const isFav = state.fav.has(it.zh);
+  const isAte = state.ate.has(it.zh);
+  const mapQ = encodeURIComponent(it.brandZh + ' ' + it.zh);
+  const mapQ2 = encodeURIComponent(it.zh);
+  return '<article class="card' + (isAte ? ' ate' : '') + '" data-zh="' + esc(it.zh) + '">' +
+    '<div class="top">' +
+      '<span class="rank' + (m ? ' medal' : '') + '">' + (m ? m + ' ' : '') + rank + '위</span>' +
+      '<div class="badges">' +
+        (it.badge === 'new' ? '<span class="bg new">🆕 신상·화제</span>' : '<span class="bg pick">🏆 필수템</span>') +
+        (it.hot ? '<span class="bg hot">🔥 품절·대기주의</span>' : '') +
+      '</div>' +
+    '</div>' +
+    '<div>' +
+      '<h3 class="name">' + esc(it.ko) + '</h3>' +
+      '<div class="brand">' + esc(it.brand) + ' · <span class="zh">' + esc(it.brandZh) + '</span></div>' +
+    '</div>' +
+    '<div class="zhrow">' +
+      '<span class="zhname zh">' + esc(it.zh) + '</span>' +
+      '<button class="iconbtn copy" data-copy="' + esc(it.zh) + '">📋 복사</button>' +
+    '</div>' +
+    '<div class="stars"><b>★ ' + it.stars.toFixed(1) + '</b><span class="bar"><i style="width:' + (it.stars/5*100) + '%"></i></span><span>편집 점수 / 5.0</span></div>' +
+    '<p class="desc">' + esc(it.desc) + '</p>' +
+    '<div class="pricerow"><span class="cny">' + p.cny + '</span>' + (p.krw ? '<span class="krw">' + p.krw + '</span>' : '') +
+      (it.priceNote ? '<span class="note">' + esc(it.priceNote) + '</span>' : '') + '</div>' +
+    '<div class="pc">' +
+      '<div class="row good"><span class="k">호평</span><span class="v">' + esc(it.pros) + '</span></div>' +
+      '<div class="row bad"><span class="k">주의</span><span class="v">' + esc(it.cons) + '</span></div>' +
+    '</div>' +
+    (it.tip ? '<div class="tip">💡 ' + esc(it.tip) + '</div>' : '') +
+    '<div class="actions">' +
+      '<a class="act" href="https://ditu.amap.com/search?query=' + mapQ + '" target="_blank" rel="noopener">📍 고덕지도</a>' +
+      '<a class="act" href="https://www.google.com/maps/search/?api=1&query=' + mapQ2 + '" target="_blank" rel="noopener">🗺 구글맵</a>' +
+      '<button class="act fav" data-fav="' + esc(it.zh) + '" aria-pressed="' + isFav + '">' + (isFav ? '♥ 찜함' : '♡ 찜') + '</button>' +
+      '<button class="act ate" data-ate="' + esc(it.zh) + '" aria-pressed="' + isAte + '">' + (isAte ? '✅ 먹어봄' : '✅ 먹어봄 도장') + '</button>' +
+    '</div>' +
+  '</article>';
+}
+
+function bindCards(){
+  listEl.querySelectorAll('.copy').forEach(b => b.addEventListener('click', async () => {
+    await copyText(b.dataset.copy, '중국어 이름을 복사했어요: ' + b.dataset.copy);
+  }));
+  listEl.querySelectorAll('[data-fav]').forEach(b => b.addEventListener('click', () => {
+    const zh = b.dataset.fav;
+    if (state.fav.has(zh)) state.fav.delete(zh); else state.fav.add(zh);
+    save(); render(); renderDrawer();
+    toast(state.fav.has(zh) ? '찜 목록에 담았어요 ♥' : '찜을 뺐어요');
+  }));
+  listEl.querySelectorAll('[data-ate]').forEach(b => b.addEventListener('click', () => {
+    const zh = b.dataset.ate;
+    if (state.ate.has(zh)) state.ate.delete(zh); else state.ate.add(zh);
+    save(); render(); renderDrawer();
+    toast(state.ate.has(zh) ? '먹어봄 도장! ✅' : '도장을 지웠어요');
+  }));
+}
+
+/* ---------- drawer ---------- */
+const drawer = document.getElementById('drawer');
+const scrim = document.getElementById('scrim');
+function openDrawer(){ drawer.classList.add('on'); scrim.classList.add('on'); drawer.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; renderDrawer(); }
+function closeDrawer(){ drawer.classList.remove('on'); scrim.classList.remove('on'); drawer.setAttribute('aria-hidden','true'); document.body.style.overflow=''; }
+document.getElementById('openDrawer').addEventListener('click', openDrawer);
+document.getElementById('closeDrawer').addEventListener('click', closeDrawer);
+scrim.addEventListener('click', closeDrawer);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
+
+function listItems(){
+  return ITEMS.filter(i => state.fav.has(i.zh) || state.ate.has(i.zh));
+}
+function renderDrawer(){
+  const items = listItems();
+  const done = items.filter(i => state.ate.has(i.zh));
+  const dl = document.getElementById('dlist');
+  const badge = document.getElementById('drawerBadge');
+  badge.textContent = items.length;
+  badge.style.display = items.length ? 'inline-flex' : 'none';
+
+  if (!items.length){
+    dl.innerHTML = '<div class="empty" style="margin:8px 0;padding:26px 16px"><b>아직 비어 있어요</b>카드의 <b>♡ 찜</b>을 누르면 여기 쌓입니다.<br>여행 전에 먹고 싶은 것만 골라 두세요.</div>';
+  } else {
+    dl.innerHTML = items.map(it => {
+      const d = state.ate.has(it.zh);
+      const p = priceText(it);
+      return '<div class="drow' + (d ? ' done' : '') + '" data-zh="' + esc(it.zh) + '">' +
+        '<button class="cb" data-toggle="' + esc(it.zh) + '" aria-label="' + esc(it.ko) + ' 먹었으면 체크" aria-pressed="' + d + '"><span>✓</span></button>' +
+        '<div class="t"><div class="n">' + esc(it.ko) + '</div>' +
+          '<div class="z zh">' + esc(it.zh) + '</div>' +
+          '<div class="p">' + p.cny + (p.krw ? ' · ' + p.krw : '') + '</div></div>' +
+        '<button class="rm" data-remove="' + esc(it.zh) + '" aria-label="목록에서 빼기">✕</button>' +
+      '</div>';
+    }).join('');
+  }
+  const n = items.length, k = done.length;
+  const pct = n ? Math.round(k / n * 100) : 0;
+  document.getElementById('progBar').style.width = pct + '%';
+  document.getElementById('progText').textContent = k + ' / ' + n + '개 완료';
+  document.getElementById('progPct').textContent = pct + '%';
+
+  const known = arr => arr.filter(i => i.price != null);
+  const sum = arr => known(arr).reduce((s, i) => s + i.price, 0);
+  const left = items.filter(i => !state.ate.has(i.zh));
+  const unknownLeft = left.length - known(left).length;
+  const unknownAll = items.length - known(items).length;
+  document.getElementById('totLeft').innerHTML = '¥' + sum(left).toFixed(1).replace('.0','') + ' <small>약 ' + won(krw(sum(left))) + '원</small>';
+  document.getElementById('totAll').innerHTML = '¥' + sum(items).toFixed(1).replace('.0','') + ' <small>약 ' + won(krw(sum(items))) + '원</small>';
+  document.getElementById('dnote').textContent =
+    '환율 1¥ = 약 ' + Math.round(RATE) + '원 기준 · ' +
+    (unknownAll ? '가격 미확인 ' + unknownAll + '개는 합계에서 제외' + (unknownLeft ? ' (남은 것 중 ' + unknownLeft + '개)' : '') : '모든 가격 확인됨');
+
+  dl.querySelectorAll('[data-toggle]').forEach(b => b.addEventListener('click', () => {
+    const zh = b.dataset.toggle;
+    if (state.ate.has(zh)) state.ate.delete(zh);
+    else { state.ate.add(zh); if (!state.fav.has(zh)) state.fav.add(zh); }
+    save(); renderDrawer(); render();
+  }));
+  dl.querySelectorAll('[data-remove]').forEach(b => b.addEventListener('click', () => {
+    const zh = b.dataset.remove;
+    state.fav.delete(zh); state.ate.delete(zh);
+    save(); renderDrawer(); render();
+  }));
+}
+document.getElementById('clearAte').addEventListener('click', () => {
+  if (!state.ate.size) { toast('아직 먹어봄 도장이 없어요'); return; }
+  state.ate.clear(); save(); renderDrawer(); render(); toast('먹어봄 도장을 모두 지웠어요');
+});
+document.getElementById('clearList').addEventListener('click', () => {
+  if (!listItems().length) { toast('리스트가 이미 비어 있어요'); return; }
+  if (!confirm('먹킷리스트를 모두 비울까요? 찜과 먹어봄 기록이 함께 지워집니다.')) return;
+  state.fav.clear(); state.ate.clear(); save(); renderDrawer(); render(); toast('리스트를 비웠어요');
+});
+document.getElementById('copyKakao').addEventListener('click', () => {
+  const items = listItems();
+  if (!items.length) { toast('먹킷리스트가 비어 있어요'); return; }
+  const lines = ['🇨🇳 내 중국 먹킷리스트 (' + items.length + '개)', ''];
+  items.forEach((it, i) => {
+    const p = priceText(it);
+    lines.push((i+1) + '. ' + it.ko + ' (' + it.zh + ')');
+    lines.push('   ' + p.cny + (p.krw ? ' · ' + p.krw : ''));
+  });
+  const left = items.filter(i => !state.ate.has(i.zh));
+  const known = left.filter(i => i.price != null);
+  const sum = known.reduce((s,i)=>s+i.price,0);
+  lines.push('');
+  lines.push('남은 예상 합계: ¥' + sum.toFixed(1).replace('.0','') + ' (약 ' + won(krw(sum)) + '원)');
+  lines.push('※ 1¥ = 약 ' + Math.round(RATE) + '원 기준, 가격 미확인 ' + (left.length-known.length) + '개 제외');
+  lines.push('전체 랭킹: https://roro0913.github.io/china-snack-rank/');
+  copyText(lines.join('\n'), '카톡에 붙여넣을 먹킷리스트를 복사했어요');
+});
+
+/* ---------- search ---------- */
+const qEl = document.getElementById('q');
+const qClear = document.getElementById('qClear');
+qEl.addEventListener('input', () => {
+  state.q = qEl.value;
+  qClear.classList.toggle('on', !!state.q);
+  render();
+});
+qClear.addEventListener('click', () => { qEl.value=''; state.q=''; qClear.classList.remove('on'); render(); qEl.focus(); });
+
+/* ---------- clipboard + toast ---------- */
+let toastTimer = null;
+function toast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('on');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('on'), 1900);
+}
+async function copyText(text, okMsg){
+  try {
+    if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); }
+    else {
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+    }
+    toast(okMsg || '복사했어요');
+  } catch(e){
+    toast('복사가 안 됐어요. 길게 눌러 직접 복사해 주세요: ' + text);
+  }
+}
+
+/* ---------- init ---------- */
+buildChips();
+render();
+renderDrawer();
+</script>
+</body>
+</html>
