@@ -201,6 +201,9 @@
     .sechead{margin:26px 0 2px}
     .drawer{width:100%;top:auto;bottom:0;height:88%;border-radius:20px 20px 0 0;border-left:0;border-top:1px solid var(--line-2);transform:translateY(104%)}
     .drawer.on{transform:none}
+    .dfoot{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+    .dfoot .btn{min-width:0;font-size:12px;padding:10px 6px}
+    .dfoot .btn.kakao{grid-column:1 / -1}
     .drawerbtn{padding:0 12px;font-size:13px}
     .statrow{gap:6px}
     .pill{font-size:11.5px;padding:5px 10px}
@@ -675,6 +678,12 @@ function priceText(it){
   if (it.price == null) return { cny:'가격 미확인', krw:'' };
   return { cny:'¥' + (Number.isInteger(it.price) ? it.price : it.price.toFixed(1)), krw:'약 ' + won(krw(it.price)) + '원' };
 }
+// 가격이 없을 때 비고에 '가격 미확인'이 겹쳐 나오지 않게 정리
+function noteText(it){
+  let note = it.priceNote || '';
+  if (it.price == null) note = note.replace(/,\s*가격 미확인$/, '').replace(/^가격 미확인$/, '');
+  return note;
+}
 function esc(s){ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 
 /* ---------- counts for chips ---------- */
@@ -801,7 +810,7 @@ function cardHTML(it, rank){
     '<div class="stars"><b>★ ' + it.stars.toFixed(1) + '</b><span class="bar"><i style="width:' + (it.stars/5*100) + '%"></i></span><span>편집 점수 / 5.0</span></div>' +
     '<p class="desc">' + esc(it.desc) + '</p>' +
     '<div class="pricerow"><span class="cny">' + p.cny + '</span>' + (p.krw ? '<span class="krw">' + p.krw + '</span>' : '') +
-      (it.priceNote ? '<span class="note">' + esc(it.priceNote) + '</span>' : '') + '</div>' +
+      (noteText(it) ? '<span class="note">' + esc(noteText(it)) + '</span>' : '') + '</div>' +
     '<div class="pc">' +
       '<div class="row good"><span class="k">호평</span><span class="v">' + esc(it.pros) + '</span></div>' +
       '<div class="row bad"><span class="k">주의</span><span class="v">' + esc(it.cons) + '</span></div>' +
@@ -884,8 +893,8 @@ function renderDrawer(){
   document.getElementById('totLeft').innerHTML = '¥' + sum(left).toFixed(1).replace('.0','') + ' <small>약 ' + won(krw(sum(left))) + '원</small>';
   document.getElementById('totAll').innerHTML = '¥' + sum(items).toFixed(1).replace('.0','') + ' <small>약 ' + won(krw(sum(items))) + '원</small>';
   document.getElementById('dnote').textContent =
-    '환율 1¥ = 약 ' + Math.round(RATE) + '원 기준 · ' +
-    (unknownAll ? '가격 미확인 ' + unknownAll + '개는 합계에서 제외' + (unknownLeft ? ' (남은 것 중 ' + unknownLeft + '개)' : '') : '모든 가격 확인됨');
+    '환율 1¥ ≈ ' + Math.round(RATE) + '원 · ' +
+    (unknownAll ? '가격 미확인 ' + unknownAll + '개 제외' + (unknownLeft ? ' (남은 것 ' + unknownLeft + '개)' : '') + ' · 매장가 기준' : '모든 가격 확인됨 · 매장가 기준');
 
   dl.querySelectorAll('[data-toggle]').forEach(b => b.addEventListener('click', () => {
     const zh = b.dataset.toggle;
